@@ -38,7 +38,7 @@ test:
 
 build:
 	@echo Version: $(VERSION) $(BUILD_DATE)
-	go build -v $(BUILD_TAGS) $(BUILD_ARGS)
+	CGO_ENABLED=0 go build -v $(BUILD_TAGS) $(BUILD_ARGS)
 
 publish-images:
 	@echo Version: $(VERSION) $(BUILD_DATE)
